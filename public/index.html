@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16121e">
+<meta name="description" content="VV — визуальный мир. Коллекция оригинальных образов.">
+<title>VV — The Experience</title>
+<link rel="icon" href="assets/sunset.png" type="image/png">
+<link rel="preload" href="assets/swing.png" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header" id="header">
+  <a class="brand" href="#top" aria-label="VV — на главную"><span class="mark" aria-hidden="true"><i></i><i></i></span></a>
+  <nav class="desktop-nav" aria-label="Навигация">
+    <a href="#world">Мир VV</a><a href="#gallery">Галерея</a><a href="#downloads">Материалы</a>
+  </nav>
+  <button class="header-action" data-open="0"><span class="play-mini" aria-hidden="true"></span> Смотреть визуалы</button>
+  <button class="menu-button" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+</header>
+<nav class="mobile-nav" aria-label="Мобильная навигация" hidden>
+  <a href="#world">Мир VV</a><a href="#gallery">Галерея</a><a href="#downloads">Материалы</a><button data-open="0">Смотреть визуалы</button>
+</nav>
+<main id="top">
+  <section class="opening" aria-label="VV">
+    <div class="hero">
+      <div class="hero-image"><img src="assets/swing.png" alt="Девушка на качелях перед огромным символом VV на фоне розово-фиолетового неба"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-info">
+        <p class="eyebrow"><span class="line"></span> VV / THE EXPERIENCE</p>
+        <h1>Мир вне<br>рамок<span>.</span></h1>
+        <button class="primary" data-open="0"><span class="play-mini"></span> Смотреть визуалы</button>
+      </div>
+      <a class="scroll-link" href="#world"><span>Листай вниз</span><span class="scroll-icon"><i></i></span></a>
+      <div class="hero-caption">VV<br><span>THE VISUAL WORLD</span></div>
+    </div>
+  </section>
+  <section class="world" id="world">
+    <div class="world-top reveal">
+      <p class="eyebrow"><span class="line"></span> МИР VV</p>
+      <h2>Обычное<br>не <em>существует.</em></h2>
+      <p class="body-copy">Между реальностью и воображением. Там, где небо становится символом, а каждый кадр — отдельным миром.</p>
+    </div>
+    <div class="feature-frame reveal">
+      <button class="image-button" data-open="1" aria-label="Посмотреть арт Небо VV">
+        <img src="assets/clouds.png" alt="Гигантские облака в форме VV, парашют и люди на лугу" loading="lazy">
+        <span class="view-icon" aria-hidden="true">+</span>
+      </button>
+      <div class="feature-label"><span>VV / VISUALS</span><h3>Выше облаков.</h3><span>Небо VV</span></div>
+    </div>
+  </section>
+  <section class="statement">
+    <div class="statement-bg"></div>
+    <div class="statement-in reveal">
+      <span class="mark huge" aria-hidden="true"><i></i><i></i></span>
+      <p>Один символ.<br>Бесконечность миров.</p>
+    </div>
+  </section>
+  <section class="gallery" id="gallery">
+    <div class="section-head reveal"><div><p class="eyebrow"><span class="line"></span> ГАЛЕРЕЯ</p><h2>Внутри VV<span>.</span></h2></div><p class="body-copy">Рассмотри каждый кадр.</p></div>
+    <div class="gallery-grid">
+      <article class="art wide reveal"><button class="image-button" data-open="0" aria-label="Открыть На грани"><img src="assets/swing.png" alt="На грани: качели перед логотипом VV" loading="lazy"><span class="view-icon">+</span></button><div class="art-label"><h3>На грани</h3><span>VISUAL</span></div></article>
+      <article class="art square reveal"><button class="image-button" data-open="2" aria-label="Открыть Частота VV"><img src="assets/sound.png" alt="Частота VV: светлые волосы, наушники и яркий логотип" loading="lazy"><span class="view-icon">+</span></button><div class="art-label"><h3>Частота VV</h3><span>VISUAL</span></div></article>
+      <article class="art square offset reveal"><button class="image-button" data-open="1" aria-label="Открыть Небо VV"><img src="assets/clouds.png" alt="Небо VV" loading="lazy"><span class="view-icon">+</span></button><div class="art-label"><h3>Небо VV</h3><span>VISUAL</span></div></article>
+      <article class="art wide reveal"><button class="image-button sunset" data-open="3" aria-label="Открыть Символ"><img src="assets/sunset.png" alt="Белый логотип VV на лавандовом закате" loading="lazy"><span class="view-icon">+</span></button><div class="art-label"><h3>Символ</h3><span>ARTWORK</span></div></article>
+    </div>
+  </section>
+  <section class="downloads" id="downloads">
+    <div class="download-intro reveal"><p class="eyebrow"><span class="line"></span> МАТЕРИАЛЫ</p><h2>Забери<br>часть VV<span>.</span></h2><p class="body-copy">Оригинальные изображения в полном разрешении.</p></div>
+    <div class="download-list reveal">
+      <a href="assets/swing.png" download="VV-На-грани.png"><img src="assets/swing.png" alt=""><span><strong>На грани</strong><small>PNG · 1672 × 941</small></span><span class="download-icon" aria-hidden="true">↓</span></a>
+      <a href="assets/clouds.png" download="VV-Небо.png"><img src="assets/clouds.png" alt=""><span><strong>Небо VV</strong><small>PNG · 1254 × 1254</small></span><span class="download-icon" aria-hidden="true">↓</span></a>
+      <a href="assets/sound.png" download="VV-Частота.png"><img src="assets/sound.png" alt=""><span><strong>Частота VV</strong><small>PNG · 1254 × 1254</small></span><span class="download-icon" aria-hidden="true">↓</span></a>
+      <a href="assets/sunset.png" download="VV-Символ.png"><img src="assets/sunset.png" alt=""><span><strong>Символ</strong><small>PNG · 2048 × 2048</small></span><span class="download-icon" aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+</main>
+<footer><a href="#top" class="brand" aria-label="VV — наверх"><span class="mark" aria-hidden="true"><i></i><i></i></span></a><span>VV / THE EXPERIENCE</span><a href="#top">Наверх <span aria-hidden="true">↑</span></a></footer>
+<dialog id="viewer" aria-label="Просмотр визуалов">
+ <div class="viewer-top"><span class="mark" aria-hidden="true"><i></i><i></i></span><span id="counter"></span><button class="close" aria-label="Закрыть просмотр">×</button></div>
+ <div class="viewer-body"><button class="previous viewer-nav" aria-label="Предыдущий кадр">‹</button><img id="viewer-image" alt=""><button class="next viewer-nav" aria-label="Следующий кадр">›</button></div>
+ <div class="viewer-bottom"><div><h2 id="viewer-title"></h2><p>VV / THE VISUAL WORLD</p></div><button id="autoplay" aria-label="Начать автоматический показ"><span class="play-mini"></span><span>Автопоказ</span></button><a id="download" download>Скачать PNG</a></div>
+</dialog>
+<script src="app.js"></script>
+</body></html>
